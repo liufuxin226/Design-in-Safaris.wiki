@@ -1,0 +1,1 @@
+Frans explained in his paper that “the original meaning of anthropomorphism is that of misattribution of human qualities to nonhumans, or at least overestimation of the similarities be
